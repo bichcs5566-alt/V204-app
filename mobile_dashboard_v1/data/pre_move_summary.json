@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-27 20:24:59",
+  "generated_at": "2026-12-04 20:13:02",
   "source": "pre_move_engine",
   "input_file": "feature_panel_daily.csv",
-  "total_candidates": 44,
+  "total_candidates": 774,
   "ui_candidates": 30,
   "buy_count": 3,
-  "test_count": 9,
-  "watch_count": 32,
-  "latest_date": "2026-11-27",
+  "test_count": 8,
+  "watch_count": 763,
+  "latest_date": "2026-12-04",
   "note": "PRE 是主力佈局預判，只適合小倉試單，不等於正式重倉買進。"
 }
