@@ -1,17 +1,20 @@
-﻿{
+{
   "version": "v266.57",
-  "status": "running",
-  "job_status": "running",
+  "status": "success",
+  "job_status": "success",
   "run_id": "48928364239",
   "run_number": "482",
   "workflow": "data_pipeline",
   "branch": "main",
-  "start_time": "2026-12-12T12:01:47.493034+08:00",
-  "started_at": "2026-12-12T12:01:47.493034+08:00",
+  "start_time": "2026-12-12T12:01:47+08:00",
+  "started_at": "2026-12-12T12:01:47+08:00",
   "start_epoch": 1797048107,
-  "updated_at": "2026-12-12 12:47:21",
+  "end_time": "2026-12-12T12:48:07.538913+08:00",
+  "completed_at": "2026-12-12T12:48:07.538913+08:00",
+  "end_epoch": 1797050887,
+  "elapsed_seconds": 2780,
+  "duration_text": "46分20秒",
+  "updated_at": "2026-12-12T12:48:07.538913+08:00",
   "timezone": "Asia/Taipei",
-  "source": "github_actions_live_timer",
-  "last_update": "2026-12-12 12:47:21",
-  "time_source": "github_actions_taipei"
+  "source": "github_actions_live_timer"
 }
