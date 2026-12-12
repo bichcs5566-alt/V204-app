@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-08 22:47:38",
+  "generated_at": "2026-12-12 04:35:25",
   "source": "backfill_missing_days",
   "before_last_date": "2026-04-24",
-  "after_last_date": "2026-12-08",
-  "rows": 5097296,
+  "after_last_date": "2026-12-11",
+  "rows": 5103146,
   "stock_count": 2003,
-  "unique_dates": 2969,
+  "unique_dates": 2972,
   "filled_days": [
     {
       "date": "2026-04-27",
@@ -194,8 +194,8 @@
     },
     {
       "date": "2026-06-17",
-      "rows": 1942,
-      "symbols": 1942
+      "rows": 1954,
+      "symbols": 1954
     },
     {
       "date": "2026-06-18",
@@ -349,8 +349,8 @@
     },
     {
       "date": "2026-07-30",
-      "rows": 1947,
-      "symbols": 1947
+      "rows": 1945,
+      "symbols": 1945
     },
     {
       "date": "2026-07-31",
@@ -479,8 +479,8 @@
     },
     {
       "date": "2026-09-04",
-      "rows": 1944,
-      "symbols": 1944
+      "rows": 1946,
+      "symbols": 1946
     },
     {
       "date": "2026-09-07",
@@ -594,8 +594,8 @@
     },
     {
       "date": "2026-10-07",
-      "rows": 1954,
-      "symbols": 1954
+      "rows": 1944,
+      "symbols": 1944
     },
     {
       "date": "2026-10-08",
@@ -816,6 +816,21 @@
       "date": "2026-12-08",
       "rows": 1946,
       "symbols": 1946
+    },
+    {
+      "date": "2026-12-09",
+      "rows": 1949,
+      "symbols": 1949
+    },
+    {
+      "date": "2026-12-10",
+      "rows": 1947,
+      "symbols": 1947
+    },
+    {
+      "date": "2026-12-11",
+      "rows": 1952,
+      "symbols": 1952
     }
   ],
   "skipped_days": [
@@ -1081,6 +1096,10 @@
     },
     {
       "date": "2026-12-06",
+      "reason": "weekend"
+    },
+    {
+      "date": "2026-12-12",
       "reason": "weekend"
     }
   ]

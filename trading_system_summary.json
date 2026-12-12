@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 22:54:16",
+  "generated_at": "2026-12-12 04:46:02",
   "source": "final_trading_system_allocator",
   "capital_assumption": 1000000,
   "regime": "BEAR",
@@ -24,21 +24,21 @@
       "watch": 4
     }
   },
-  "total_rows": 1113,
+  "total_rows": 353,
   "top_rows": 2,
-  "watch_rows": 11,
-  "block_rows": 1100,
-  "allowed_rows": 2,
+  "watch_rows": 10,
+  "block_rows": 341,
+  "allowed_rows": 1,
   "entry_counts": {
-    "WAIT": 987,
-    "PULLBACK": 124,
+    "WAIT": 217,
+    "PULLBACK": 134,
     "REVERSAL": 2
   },
   "bucket_counts": {
-    "PRE": 861,
-    "ALPHA": 240,
+    "ALPHA": 229,
+    "PRE": 112,
     "CORE": 12
   },
-  "allowed_amount": 40000,
+  "allowed_amount": 20000,
   "rule": "市場狀態 + 策略分流 + TOP標註 + entry timing + 總曝險。只做 allowed=True。"
 }

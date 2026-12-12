@@ -1,4 +1,4 @@
-{
+﻿{
   "version": "v266.57",
   "status": "running",
   "job_status": "running",
@@ -9,7 +9,9 @@
   "start_time": "2026-12-12T12:01:47.493034+08:00",
   "started_at": "2026-12-12T12:01:47.493034+08:00",
   "start_epoch": 1797048107,
-  "updated_at": "2026-12-12T12:01:47.493034+08:00",
+  "updated_at": "2026-12-12 12:47:21",
   "timezone": "Asia/Taipei",
-  "source": "github_actions_live_timer"
+  "source": "github_actions_live_timer",
+  "last_update": "2026-12-12 12:47:21",
+  "time_source": "github_actions_taipei"
 }

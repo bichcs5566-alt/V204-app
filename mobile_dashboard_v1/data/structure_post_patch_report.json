@@ -5,7 +5,7 @@
   "changed_original_score": false,
   "changed_action": false,
   "changed_position": false,
-  "feature_rows": 5097296,
+  "feature_rows": 5103146,
   "files": {
     "candidates.csv": 480,
     "mobile_dashboard_v1/data/candidates.csv": 480,
@@ -19,18 +19,18 @@
     "mobile_dashboard_v1/data/ignition_candidates.csv": 10,
     "strategy_evolution.csv": 10,
     "mobile_dashboard_v1/data/strategy_evolution.csv": 10,
-    "selection_debug.csv": 240,
-    "mobile_dashboard_v1/data/selection_debug.csv": 240,
-    "pre_move_candidates.csv": 861,
-    "mobile_dashboard_v1/data/pre_move_candidates.csv": 861,
+    "selection_debug.csv": 241,
+    "mobile_dashboard_v1/data/selection_debug.csv": 241,
+    "pre_move_candidates.csv": 112,
+    "mobile_dashboard_v1/data/pre_move_candidates.csv": 112,
     "top_opportunities.csv": 5,
     "mobile_dashboard_v1/data/top_opportunities.csv": 5,
-    "final_action_plan.csv": 1115,
-    "mobile_dashboard_v1/data/final_action_plan.csv": 1115
+    "final_action_plan.csv": 355,
+    "mobile_dashboard_v1/data/final_action_plan.csv": 355
   },
-  "updated_at": "2026-12-08 22:55:22",
+  "updated_at": "2026-12-12 04:47:41",
   "description": "最後補寫結構前置分、續強品質分、IGNITION突破品質分與測試排序分；不覆蓋原策略。",
   "structure_stock_count": 2001,
   "continuation_stock_count": 2001,
-  "ignition_power_stock_count": 1931
+  "ignition_power_stock_count": 1958
 }
