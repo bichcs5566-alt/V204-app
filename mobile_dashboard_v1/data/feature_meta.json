@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-12 04:43:40",
+  "generated_at": "2026-12-16 20:46:25",
   "source": "v266_build_features",
-  "rows": 5103146,
+  "rows": 5110827,
   "stock_count": 2003,
   "start_date": "2015-01-02",
-  "end_date": "2026-12-11",
-  "latest_rows": 1952,
-  "latest_has_60d_count": 1948
+  "end_date": "2026-12-16",
+  "latest_rows": 1963,
+  "latest_has_60d_count": 1959
 }
