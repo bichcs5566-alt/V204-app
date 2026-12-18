@@ -4,7 +4,7 @@
   "changed_strategy_logic": false,
   "changed_action": false,
   "changed_position": false,
-  "updated_at": "2026-12-18 02:05:50",
+  "updated_at": "2026-12-19 01:35:09",
   "files": {
     "trade_plan.csv": {
       "trade_plan.csv": {
@@ -29,11 +29,11 @@
     "final_action_plan.csv": {
       "final_action_plan.csv": {
         "status": "updated",
-        "rows": 804
+        "rows": 370
       },
       "mobile_dashboard_v1/data/final_action_plan.csv": {
         "status": "updated",
-        "rows": 804
+        "rows": 370
       }
     },
     "candidates.csv": {
@@ -69,11 +69,11 @@
     "pre_move_candidates.csv": {
       "pre_move_candidates.csv": {
         "status": "updated",
-        "rows": 550
+        "rows": 116
       },
       "mobile_dashboard_v1/data/pre_move_candidates.csv": {
         "status": "updated",
-        "rows": 550
+        "rows": 116
       }
     },
     "top_opportunities.csv": {
@@ -87,24 +87,24 @@
       }
     }
   },
-  "memory_rows": 804,
+  "memory_rows": 370,
   "states": {
-    "觀察": 651,
-    "突破中": 58,
-    "吸籌中": 37,
-    "試盤中": 30,
-    "出貨疑慮": 28
+    "觀察": 184,
+    "吸籌中": 73,
+    "突破中": 45,
+    "試盤中": 41,
+    "出貨疑慮": 27
   },
   "transition_labels": {
-    "持續觀察": 688,
-    "準IGNITION": 58,
-    "升級觀察": 30,
-    "降級風險": 28
+    "持續觀察": 257,
+    "準IGNITION": 45,
+    "升級觀察": 41,
+    "降級風險": 27
   },
   "ignition_flags": {
-    "NO": 688,
-    "READY": 58,
-    "WATCH_UP": 30,
-    "RISK": 28
+    "NO": 257,
+    "READY": 45,
+    "WATCH_UP": 41,
+    "RISK": 27
   }
 }
