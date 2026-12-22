@@ -4,16 +4,16 @@
   "changed_strategy_logic": false,
   "changed_action": false,
   "changed_position": false,
-  "updated_at": "2026-12-22 04:46:08",
+  "updated_at": "2026-12-23 02:49:57",
   "files": {
     "timing_candidates.csv": {
       "timing_candidates.csv": {
         "status": "updated",
-        "rows": 325
+        "rows": 1121
       },
       "mobile_dashboard_v1/data/timing_candidates.csv": {
         "status": "updated",
-        "rows": 325
+        "rows": 1121
       }
     },
     "trade_plan.csv": {
@@ -29,11 +29,11 @@
     "final_action_plan.csv": {
       "final_action_plan.csv": {
         "status": "updated",
-        "rows": 373
+        "rows": 1195
       },
       "mobile_dashboard_v1/data/final_action_plan.csv": {
         "status": "updated",
-        "rows": 373
+        "rows": 1195
       }
     },
     "candidates.csv": {
@@ -69,11 +69,11 @@
     "pre_move_candidates.csv": {
       "pre_move_candidates.csv": {
         "status": "updated",
-        "rows": 119
+        "rows": 941
       },
       "mobile_dashboard_v1/data/pre_move_candidates.csv": {
         "status": "updated",
-        "rows": 119
+        "rows": 941
       }
     },
     "top_opportunities.csv": {
@@ -88,10 +88,10 @@
     }
   },
   "trigger_labels": {
-    "強點火事件": 181,
-    "準點火事件": 80,
-    "早期轉強事件": 56,
-    "無事件": 55,
+    "無事件": 862,
+    "強點火事件": 177,
+    "準點火事件": 82,
+    "早期轉強事件": 73,
     "過熱/風險事件": 1
   }
 }

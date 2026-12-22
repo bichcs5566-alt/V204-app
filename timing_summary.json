@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-21 20:44:43",
+  "generated_at": "2026-12-22 18:48:27",
   "source": "feature_timing_engine",
-  "rows": 325,
+  "rows": 1121,
   "entry_counts": {
-    "WAIT": 278,
-    "PULLBACK": 47
+    "WAIT": 1093,
+    "PULLBACK": 28
   },
   "lane_counts": {
-    "ALPHA": 194,
-    "PRE": 119,
+    "PRE": 936,
+    "ALPHA": 173,
     "CORE": 12
   },
   "rule": "BREAK 突破；PULLBACK 回檔；REVERSAL 反轉；WAIT 等待。"
