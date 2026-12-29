@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-28 21:14:50",
+  "generated_at": "2026-12-29 18:22:28",
   "source": "v265_3_dual_engine_core",
   "price_source": "price_panel_daily.csv",
-  "signal_date": "2026-12-28",
-  "trade_date": "2026-12-29",
+  "signal_date": "2026-12-29",
+  "trade_date": "2026-12-30",
   "data_state": "fresh",
   "market_regime": "RANGE",
   "regime_info": {
@@ -12,7 +12,7 @@
     "pct_mom20_pos": 0.0,
     "pct_strong": 0.0,
     "median_mom20": 0.0,
-    "avg_volume_ratio": 0.6112,
+    "avg_volume_ratio": 0.6563,
     "regime_score": 2
   },
   "trade_plan_count": 14,
@@ -23,7 +23,7 @@
   "alpha_trade_count": 8,
   "execution_rule": "Market Regime → Core/Alpha Router → T+1人工下單",
   "bridge_source": "v265_3_dashboard_bridge",
-  "bridge_generated_at": "2026-12-28 21:14:50",
+  "bridge_generated_at": "2026-12-29 18:22:28",
   "bridge_files": [
     {
       "file": "trade_plan.csv",
