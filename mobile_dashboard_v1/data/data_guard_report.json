@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-22 18:47:19",
+  "generated_at": "2026-12-29 19:31:48",
   "source": "v266_data_guard",
   "status": "PASS",
   "feature_file": "feature_panel_daily.csv",
-  "unique_dates": 2977,
-  "latest_date": "2026-12-22",
-  "latest_count": 1946,
-  "has_60d_count": 1938,
-  "zero_mom20_ratio": 0.4498,
-  "above_ma20_ratio": 0.7631,
-  "valid_mom20_count": 1941,
+  "unique_dates": 2982,
+  "latest_date": "2026-12-29",
+  "latest_count": 1964,
+  "has_60d_count": 1956,
+  "zero_mom20_ratio": 0.4569,
+  "above_ma20_ratio": 0.6634,
+  "valid_mom20_count": 1959,
   "reason": "data guard passed"
 }
