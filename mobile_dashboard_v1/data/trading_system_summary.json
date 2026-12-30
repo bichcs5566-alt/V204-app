@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 19:32:56",
+  "generated_at": "2026-12-30 23:21:14",
   "source": "final_trading_system_allocator",
   "capital_assumption": 1000000,
   "regime": "BEAR",
@@ -24,18 +24,17 @@
       "watch": 4
     }
   },
-  "total_rows": 1005,
+  "total_rows": 904,
   "top_rows": 2,
   "watch_rows": 10,
-  "block_rows": 993,
+  "block_rows": 892,
   "allowed_rows": 2,
   "entry_counts": {
-    "WAIT": 964,
-    "PULLBACK": 40,
-    "REVERSAL": 1
+    "WAIT": 856,
+    "PULLBACK": 48
   },
   "bucket_counts": {
-    "PRE": 753,
+    "PRE": 652,
     "ALPHA": 240,
     "CORE": 12
   },
